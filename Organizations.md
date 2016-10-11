@@ -19,7 +19,7 @@ Units of organization:
 
     :SAINT_SAVVAS_R a org:Unit, edxl:Organization;
        org:unitOf :SAINT_SAVVAS;
-       skos:prefLabel "Radiotherapeutic A.
+       skos:prefLabel "Radiotherapeutic A".
 
 Optional textual representation of same RDF graph structure as a tree:
 
