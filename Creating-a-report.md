@@ -14,7 +14,8 @@ A count can be linked to an organization with report property. Static informatio
         edxl:reports hospitals:Hospital1Unit2;
         edxl:hasValue 3; 
 
-#Complex reports
+#Composite reports
+Reports can contain sub reports using item property. HospitalStatus is a report type defined by EDXL HAVE standard. 
 EDXL vocabulary can be enhanced by using prov, org, and geo ontologies. 
 
     @prefix prov: <http://www.w3.org/ns/prov#>.
