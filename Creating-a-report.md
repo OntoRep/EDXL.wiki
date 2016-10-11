@@ -2,7 +2,7 @@
 Simplest report type is a count. Count expresses number of entities such as resources of certain category
 A count can be linked to an organization with report property. Static information hospitals and their units are described in "hospitals" data and linked by their URI.
 
-@prefix hospitals: <http//example.org/hospitals#>.
+    @prefix hospitals: <http//example.org/hospitals#>.
 
     :C1 a edxl:Count,
         edxl:hasCategory edxl:HospitalBedCategory, edxl:Unassigned;		
