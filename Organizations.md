@@ -6,7 +6,7 @@ A simple organizaton with only one site.
 
     :Hospital1 a org:Site, org:Organization, edxl:Organization;
         skos:prefLabel "Example hospital organization";
-	org:siteAddress {geo:lat:xxx; geo:lon:xxx};
+        org:siteAddress {geo:lat:xxx; geo:lon:xxx};
 	    edxl:hasCategory edxl:Hospital.
 
 A more complex example with several units.
